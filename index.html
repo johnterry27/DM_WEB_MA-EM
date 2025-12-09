@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MA'EM</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="img/Logos-3.png" type="image/x=icon" />
+    <!-- faether icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">MA'EM</a>
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="menu1"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section Start-->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Selamat Datang di <span>MA'EM</span></h1>
+        <p>Klik tombol di bawah ini untuk melihat produk.</p>
+        <br />
+        <a
+          href="#contact"
+          class="cta"
+          aria-label="Pesan sekarang"
+          >Pesan sekarang</a
+        >
+      </main>
+    </section>
+    <!-- Hero section end-->
+
+    <!-- About section start -->
+    <section id="about" class="about">
+      <h2>Tentang Kami</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang-kami.jpg" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3>Kenapa Memilih Pangsit Kami?</h3>
+          <p>
+          MA’EM lahir dari resep keluarga yang terus disempurnakan. Kami percaya bahwa rasa terbaik datang dari proses yang dibuat dengan hati. Pangsit Chili Oil kami dibuat dari bahan premium dan kulit pangsit segar, menghasilkan sensasi pedas-gurih yang kaya dan bikin nagih.
+          </p>
+          <p>
+       Kami berkomitmen pada kualitas dan kebersihan. Setiap pesanan dikemas rapi dan higienis, siap dinikmati sebagai camilan atau hidangan utama. Tunggu apa lagi? Coba Pangsit Chili Oil kami dan rasakan sensasi pedas-gurih yang berkesan.!
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About section end-->
+
+    <!-- Menu section start -->
+    <section id="menu" class="menu">
+      <h2>Menu Kami</h2>
+      <p>Pilihan menu pangsit tersedia.</p>
+      <div class="row">
+        <div class="menu-card">
+          <img src="img/menu1.png" alt="Pangsit Goreng Chili Oil" class="menu-card-img" />
+          <h3 class="menu-card-title">- Pangsit Goreng Chili Oil -</h3>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu2.png" alt="Pengsit Ayam Kua" class="menu-card-img" />
+          <h3 class="menu-card-title">- Pengsit Ayam Kua -</h3>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu3.png"
+            alt="Ce'yam Goreng Chili"
+            class="menu-card-img"
+          />
+          <h3 class="menu-card-title">- Ce'yam Goreng Chili -</h3>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu4.png" alt="Pengsit Chili Oil" class="menu-card-img" />
+          <h3 class="menu-card-title">- Pengsit Chili Oil -</h3>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+
+    </section>
+    <!-- Menu section end -->
+
+    <!-- Contact saction start -->
+    <section id="contact" class="contact">
+      <h2>Kontak Kami</h2>
+      <p>
+        Anda bisa kontak kami langsung lewat Google Maps atau isi form online di
+        bawah.
+      </p>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3989.816745788416!2d109.32403417496457!3d-0.05090259994859271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMMKwMDMnMDMuMyJTIDEwOcKwMTknMzUuOCJF!5e0!3m2!1sid!2sid!4v1713359532023!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+        <form action="">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="Nama" />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="Email" />
+          </div>
+          <div class="input-group message-group">
+            <textarea placeholder="Isi Pesan" rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact saction end -->
+
+    <!-- Footer start -->
+    <footer>
+      <div class="social">
+        <a
+          href="https://www.instagram.com/maem_ptk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          ><i data-feather="instagram"></i
+        ></a>
+      </div>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="created">
+        <p>Created by <a href="">Tim MA'EM</a>. | &copy; 2025</p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- faether icon -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
